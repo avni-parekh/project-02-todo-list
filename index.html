@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and interactive task manager to organize your daily work.">
+
+    <title>TaskFlow | Smart To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <span>TaskFlow</span>
+            </div>
+
+            <span class="header-label">PERSONAL PRODUCTIVITY</span>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <section class="welcome-section">
+                <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+
+                <h1>Make today<br> <span>count.</span></h1>
+
+                <p class="subtitle">
+                    Organize your tasks, stay focused and get things done.
+                </p>
+            </section>
+
+            <!-- Task Input -->
+            <section class="task-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Tasks</h2>
+                        <p>Keep track of everything that matters.</p>
+                    </div>
+
+                    <span class="task-icon">✦</span>
+                </div>
+
+                <form id="form" class="task-form">
+
+                    <input
+                        type="text"
+                        id="text"
+                        placeholder="What needs to be done?"
+                        autocomplete="off"
+                        maxlength="150"
+                        aria-label="Enter a new task"
+                    >
+
+                    <button type="submit" class="add-btn">
+                        <span>+</span> Add Task
+                    </button>
+
+                </form>
+
+                <!-- Task Statistics -->
+                <div class="stats">
+                    <div>
+                        <span class="stat-number" id="total-count">0</span>
+                        <span class="stat-label">Total</span>
+                    </div>
+
+                    <div>
+                        <span class="stat-number" id="count">0</span>
+                        <span class="stat-label">Remaining</span>
+                    </div>
+
+                    <div>
+                        <span class="stat-number" id="completed-count">0</span>
+                        <span class="stat-label">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Filters -->
+                <div class="task-toolbar">
+
+                    <div class="filters" aria-label="Filter tasks">
+                        <button type="button" class="filter-btn active" data-filter="all">
+                            All
+                        </button>
+
+                        <button type="button" class="filter-btn" data-filter="active">
+                            Active
+                        </button>
+
+                        <button type="button" class="filter-btn" data-filter="done">
+                            Done
+                        </button>
+                    </div>
+
+                    <button type="button" id="clear-completed" class="clear-btn">
+                        Clear completed
+                    </button>
+
+                </div>
+
+                <!-- Task List -->
+                <ul id="list" class="task-list" aria-live="polite">
+                </ul>
+
+                <div id="empty-state" class="empty-state">
+                    <div class="empty-icon">✧</div>
+                    <h3>No tasks yet</h3>
+                    <p>Add your first task and start being productive!</p>
+                </div>
+
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>Small steps. Big progress.</p>
+                <span>MADE TO KEEP YOU FOCUSED © 2026</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
